@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEÓN FEST 2027: tres días de música, luces y buena vibra. Consulta el cartel, los horarios y 
+  compra tus boletos.">
+  <title>NEÓN FEST 2027 | Festival de música</title>
+
+  <!-- Tipografías: Bebas Neue para títulos, Inter para texto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos (se escribe en las clases 2 y 3) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">NEÓN<span>FEST</span></a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#inicio" class="nav__link">Inicio</a></li>
+        <li><a href="#lineup" class="nav__link">Cartel</a></li>
+        <li><a href="#agenda" class="nav__link">Horarios</a></li>
+        <li><a href="#boletos" class="nav__link">Boletos</a></li>
+        <li><a href="#galeria" class="nav__link">Galería</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a href="#boletos" class="btn btn--neon btn--small">Comprar</a>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__sun"></div>
+      <div class="hero__grid"></div>
+
+      <div class="hero__content container">
+        <span class="hero__badge">
+          <span class="eq"><span></span><span></span><span></span><span></span></span>
+          20 · 21 · 22 de marzo 2027 · CDMX
+        </span>
+
+        <h1 class="glitch" data-text="NEÓN FEST">NEÓN FEST</h1>
+
+        <p class="hero__text">3 días · 24 artistas · 4 escenarios · 1 noche infinita</p>
+
+        <!-- Cuenta regresiva (JavaScript la anima en la clase 4) -->
+        <div class="countdown" id="countdown">
+          <div class="countdown__box">
+            <span class="countdown__number" id="dias">00</span>
+            <span class="countdown__label">Días</span>
+          </div>
+          <div class="countdown__box">
+            <span class="countdown__number" id="horas">00</span>
+            <span class="countdown__label">Horas</span>
+          </div>
+          <div class="countdown__box">
+            <span class="countdown__number" id="minutos">00</span>
+            <span class="countdown__label">Min</span>
+          </div>
+          <div class="countdown__box">
+            <span class="countdown__number" id="segundos">00</span>
+            <span class="countdown__label">Seg</span>
+          </div>
+        </div>
+
+        <div class="hero__buttons">
+          <a href="#boletos" class="btn btn--neon">🎟️ Consigue tu boleto</a>
+          <a href="#lineup" class="btn btn--ghost">Ver cartel</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CINTA DE ARTISTAS (MARQUEE) ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>LUNA VOLTAJE ✦</span><span>LOS COMETAS ✦</span><span>DJ PIXEL ✦</span><span>LAS SUPERNOVAS ✦</span>
+        <span>MAREA ALTA ✦</span><span>KENZO BEAT ✦</span><span>ECO TROPICAL ✦</span><span>SINFONÍA ROTA ✦</span>
+        <!-- Repetimos la lista para que la animación sea infinita -->
+        <span>LUNA VOLTAJE ✦</span><span>LOS COMETAS ✦</span><span>DJ PIXEL ✦</span><span>LAS SUPERNOVAS ✦</span>
+        <span>MAREA ALTA ✦</span><span>KENZO BEAT ✦</span><span>ECO TROPICAL ✦</span><span>SINFONÍA ROTA ✦</span>
+      </div>
+    </div>
+
+    <!-- ============ CARTEL / LINE-UP ============ -->
+    <section class="section" id="lineup">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Line-up 2027</span>
+          <h2 class="section__title">El <span class="neon-text">cartel</span></h2>
+          <p class="section__subtitle">Pop, electrónica, rock, cumbia y mucho más. Pasa el mouse sobre cada artista.</p>
+        </div>
+
+        <div class="lineup__grid">
+          <article class="artist artist--headliner reveal" style="--avatar: linear-gradient(135deg, #ff2fd6, #8a2be2)">
+            <div class="artist__avatar">🌙</div>
+            <h3 class="artist__name">Luna Voltaje</h3>
+            <p class="artist__genre">Synth-pop · Headliner</p>
+            <span class="artist__day">Viernes</span>
+          </article>
+          <article class="artist reveal" style="--avatar: linear-gradient(135deg, #00f0ff, #0066ff); --delay: .1s">
+            <div class="artist__avatar">☄️</div>
+            <h3 class="artist__name">Los Cometas</h3>
+            <p class="artist__genre">Rock alternativo</p>
+            <span class="artist__day">Sábado</span>
+          </article>
+          <article class="artist reveal" style="--avatar: linear-gradient(135deg, #fff04d, #ff8a00); --delay: .2s">
+            <div class="artist__avatar">👾</div>
+            <h3 class="artist__name">DJ Pixel</h3>
+            <p class="artist__genre">Electrónica · Chiptune</p>
+            <span class="artist__day">Domingo</span>
+          </article>
+          <article class="artist reveal" style="--avatar: linear-gradient(135deg, #ff6b6b, #ff2fd6)">
+            <div class="artist__avatar">✨</div>
+            <h3 class="artist__name">Las Supernovas</h3>
+            <p class="artist__genre">Pop urbano</p>
+            <span class="artist__day">Sábado</span>
+          </article>
+          <article class="artist reveal" style="--avatar: linear-gradient(135deg, #00f5a0, #00b4d8); --delay: .1s">
+            <div class="artist__avatar">🌊</div>
+            <h3 class="artist__name">Marea Alta</h3>
+            <p class="artist__genre">Indie</p> 
+            <span class="artist__day">Viernes</span>
+          </article>
+          <article class="artist reveal" style="--avatar: linear-gradient(135deg, #8a2be2, #00f0ff); --delay: .2s">
+            <div class="artist__avatar">🎧</div>
+            <h3 class="artist__name">Kenzo Beat</h3>
+            <p class="artist__genre">Hip-hop · Lo-fi</p>
+            <span class="artist__day">Domingo</span>
+          </article>
+          <article class="artist reveal" style="--avatar: linear-gradient(135deg, #00f5a0, #fff04d); --delay: .3s">
+            <div class="artist__avatar">🌴</div>
+            <h3 class="artist__name">Eco Tropical</h3>
+            <p class="artist__genre">Cumbia electrónica</p>
+            <span class="artist__day">Sábado</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HORARIOS (PESTAÑAS) ============ -->
+    <section class="section section--alt" id="agenda">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Agenda</span>
+          <h2 class="section__title">Arma tu <span class="neon-text">ruta</span></h2>
+          <p class="section__subtitle">Elige un día para ver quién toca y en qué escenario.</p>
+        </div>
+
+        <div class="tabs reveal">
+          <button class="tab-btn active" data-tab="viernes">Viernes 20</button>
+          <button class="tab-btn" data-tab="sabado">Sábado 21</button>
+          <button class="tab-btn" data-tab="domingo">Domingo 22</button>
+        </div>
+
+        <div class="tab-panel active" id="viernes">
+          <h3 class="tab-panel__title">Viernes 20 de marzo</h3>
+          <ul class="schedule">
+            <li class="slot"><span class="slot__time">17:00</span><span class="slot__artist">Marea Alta</span><span class="slot__stage">
+              Escenario Aurora</span></li>
+            <li class="slot"><span class="slot__time">19:30</span><span class="slot__artist">Sinfonía Rota</span
+              <span class="slot__stage">Escenario Cósmico</span></li>
+            <li class="slot"><span class="slot__time">21:00</span><span class="slot__artist">Pulso Norte</span>
+              <span class="slot__stage">Carpa Eléctrica</span></li>
+            <li class="slot slot--headliner"><span class="slot__time">23:00</span><span class="slot__artist">Luna Voltaje</span>
+              <span class="slot__stage">Escenario Principal</span></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="sabado">
+          <h3 class="tab-panel__title">Sábado 21 de marzo</h3>
+          <ul class="schedule">
+            <li class="slot"><span class="slot__time">16:00</span><span class="slot__artist">Eco Tropical</span>
+              <span class="slot__stage">Escenario Aurora</span></li>
+            <li class="slot"><span class="slot__time">18:30</span><span class="slot__artist">Las Supernovas</span>
+              <span class="slot__stage">Escenario Cósmico</span></li>
+            <li class="slot"><span class="slot__time">20:30</span><span class="slot__artist">Bruma</span>
+              <span class="slot__stage">Carpa Eléctrica</span></li>
+            <li class="slot slot--headliner"><span class="slot__time">22:30</span><span class="slot__artist">Los Cometas</span>
+              <span class="slot__stage">Escenario Principal</span></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="domingo">
+          <h3 class="tab-panel__title">Domingo 22 de marzo</h3>
+          <ul class="schedule">
+            <li class="slot"><span class="slot__time">15:00</span><span class="slot__artist">Coro Galáctico</span><span class="slot__stage">Escenario Aurora</span></li>
+            <li class="slot"><span class="slot__time">17:30</span><span class="slot__artist">Kenzo Beat</span><span class="slot__stage">Carpa Eléctrica</span></li>
+            <li class="slot"><span class="slot__time">20:00</span><span class="slot__artist">Neblina</span><span class="slot__stage">Escenario Cósmico</span></li>
+            <li class="slot slot--headliner"><span class="slot__time">22:00</span><span class="slot__artist">DJ Pixel</span><span class="slot__stage">Escenario Principal</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOLETOS ============ -->
+    <section class="section" id="boletos">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Boletos</span>
+          <h2 class="section__title">Elige tu <span class="neon-text">experiencia</span></h2>
+          <p class="section__subtitle">Usa los botones + y − para armar tu pedido. Máximo 10 boletos por tipo.</p>
+        </div>
+
+        <div class="tickets__grid">
+          <article class="ticket reveal" data-name="General" data-price="1200">
+            <h3 class="ticket__name">General</h3>
+            <p class="ticket__price">$1,200</p>
+            <ul class="ticket__features">
+              <li>Acceso a los 3 días</li>
+              <li>Zona general</li>
+              <li>Pulsera LED</li>
+            </ul>
+            <div class="qty">
+              <button class="qty__btn" data-action="restar" aria-label="Quitar boleto General">−</button>
+              <span class="qty__value">0</span>
+              <button class="qty__btn" data-action="sumar" aria-label="Agregar boleto General">+</button>
+            </div>
+          </article>
+
+          <article class="ticket ticket--featured reveal" data-name="Plus" data-price="2200" style="--delay: .1s">
+            <span class="ticket__badge">🔥 Más vendido</span>
+            <h3 class="ticket__name">Plus</h3>
+            <p class="ticket__price">$2,200</p>
+            <ul class="ticket__features">
+              <li>Todo lo de General</li>
+              <li>Zona preferente frente al escenario</li>
+              <li>Fila rápida de acceso</li>
+              <li>Playera oficial</li>
+            </ul>
+            <div class="qty">
+              <button class="qty__btn" data-action="restar" aria-label="Quitar boleto Plus">−</button>
+              <span class="qty__value">0</span>
+              <button class="qty__btn" data-action="sumar" aria-label="Agregar boleto Plus">+</button>
+            </div>
+          </article>
+
+          <article class="ticket reveal" data-name="VIP" data-price="4500" style="--delay: .2s">
+            <h3 class="ticket__name">VIP</h3>
+            <p class="ticket__price">$4,500</p>
+            <ul class="ticket__features">
+              <li>Todo lo de Plus</li>
+              <li>Lounge VIP con comida</li>
+              <li>Meet &amp; greet con un artista</li>
+              <li>Estacionamiento incluido</li>
+            </ul>
+            <div class="qty">
+              <button class="qty__btn" data-action="restar" aria-label="Quitar boleto VIP">−</button>
+              <span class="qty__value">0</span>
+              <button class="qty__btn" data-action="sumar" aria-label="Agregar boleto VIP">+</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Resumen de compra (JavaScript lo calcula en la clase 5) -->
+        <aside class="summary reveal">
+          <h3 class="summary__title">🛒 Tu pedido</h3>
+          <ul class="summary__list" id="summary-list">
+            <li class="summary__empty">Aún no agregas boletos</li>
+          </ul>
+          <p class="summary__total">Total <span id="total">$0.00</span></p>
+          <button class="btn btn--neon btn--block" id="buy-btn">Comprar ahora</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="section section--alt" id="galeria">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Galería</span>
+          <h2 class="section__title">Así se vivió la <span class="neon-text">edición 2026</span></h2>
+          <p class="section__subtitle">Haz clic en una imagen para verla en grande.</p>
+        </div>
+
+        <div class="gallery__grid reveal">
+          <button class="gallery__item" style="--tile: linear-gradient(135deg, #ff2fd6, #8a2be2)" data-emoji="🎆" data-caption="Fuegos artificiales en el cierre">
+            <span class="gallery__emoji">🎆</span>
+            <span class="gallery__caption">Fuegos artificiales en el cierre</span>
+          </button>
+          <button class="gallery__item" style="--tile: linear-gradient(135deg, #00f0ff, #0066ff)" data-emoji="🎤" data-caption="Escenario Principal">
+            <span class="gallery__emoji">🎤</span>
+            <span class="gallery__caption">Escenario Principal</span>
+          </button>
+          <button class="gallery__item" style="--tile: linear-gradient(135deg, #fff04d, #ff8a00)" data-emoji="🎡" data-caption="La rueda de la fortuna">
+            <span class="gallery__emoji">🎡</span>
+            <span class="gallery__caption">La rueda de la fortuna</span>
+          </button>
+          <button class="gallery__item" style="--tile: linear-gradient(135deg, #00f5a0, #00b4d8)" data-emoji="🕺" data-caption="Baile en la Carpa Eléctrica">
+            <span class="gallery__emoji">🕺</span>
+            <span class="gallery__caption">Baile en la Carpa Eléctrica</span>
+          </button>
+          <button class="gallery__item" style="--tile: linear-gradient(135deg, #8a2be2, #ff6b6b)" data-emoji="🌮" data-caption="Zona de comida">
+            <span class="gallery__emoji">🌮</span>
+            <span class="gallery__caption">Zona de comida</span>
+          </button>
+          <button class="gallery__item" style="--tile: linear-gradient(135deg, #ff6b6b, #fff04d)" data-emoji="🌅" data-caption="Atardecer en el Escenario Aurora">
+            <span class="gallery__emoji">🌅</span>
+            <span class="gallery__caption">Atardecer en el Escenario Aurora</span>
+          </button>
+          <button class="gallery__item" style="--tile: linear-gradient(135deg, #0066ff, #ff2fd6)" data-emoji="🎸" data-caption="Solo de guitarra inolvidable">
+            <span class="gallery__emoji">🎸</span>
+            <span class="gallery__caption">Solo de guitarra inolvidable</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="section" id="unete">
+      <div class="container">
+        <div class="newsletter reveal">
+          <h2 class="section__title">Únete a la <span class="neon-text">tribu</span> 💌</h2>
+          <p class="section__subtitle">Recibe preventas exclusivas, anuncios del cartel y sorpresas.</p>
+          <form class="newsletter__form" id="newsletter-form">
+            <input class="newsletter__input" type="email" id="email" name="email" placeholder="tu@correo.com" aria-label="Correo electrónico" required>
+            <button type="submit" class="btn btn--neon">Suscribirme</button>
+          </form>
+          <small class="newsletter__error" id="email-error"></small>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <a href="#inicio" class="logo">NEÓN<span>FEST</span></a>
+      <ul class="footer__social">
+        <li><a href="#" aria-label="Instagram">📸</a></li>
+        <li><a href="#" aria-label="TikTok">🎵</a></li>
+        <li><a href="#" aria-label="YouTube">▶️</a></li>
+        <li><a href="#" aria-label="Spotify">🎧</a></li>
+      </ul>
+      <p class="footer__copy">
+        © <span id="year">2026</span> NEÓN FEST · Proyecto escolar hecho con HTML, CSS y JavaScript 💜
+      </p>
+    </div>
+  </footer>
+
+  <!-- JavaScript (se escribe en las clases 4 y 5) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
