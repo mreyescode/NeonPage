@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto NEÓN FEST</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      padding: 60px 16px;
+      font-family: 'Inter', system-ui, sans-serif;
+      background: radial-gradient(ellipse at top, #2b0a52, #07051a 65%) fixed;
+      color: #f4f1ff;
+    }
+    h1 {
+      text-align: center;
+      font-family: 'Bebas Neue', Impact, sans-serif;
+      font-weight: 400;
+      font-size: clamp(3rem, 10vw, 5.5rem);
+      letter-spacing: 3px;
+      text-shadow: 0 0 10px #ff2fd6, 0 0 40px #ff2fd6;
+    }
+    h1 span { color: #00f0ff; text-shadow: 0 0 10px #00f0ff, 0 0 40px #00f0ff; }
+    .sub { text-align: center; color: #a39fc9; margin: 4px 0 50px; }
+    .grid {
+      max-width: 1000px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;
+    }
+    a.clase {
+      display: block; padding: 28px; border-radius: 18px;
+      border: 1px solid #2a2357; background: #140f33;
+      color: inherit; text-decoration: none;
+      transition: transform .3s, border-color .3s, box-shadow .3s;
+    }
+    a.clase:hover { transform: translateY(-6px); border-color: #00f0ff; box-shadow: 0 0 25px rgba(0,240,255,.35); }
+    .num { font-family: 'Bebas Neue', Impact, sans-serif; font-size: 1.2rem; letter-spacing: 2px; color: #ff2fd6; }
+    .clase h2 { font-size: 1.15rem; margin: 4px 0 6px; }
+    .clase p { color: #a39fc9; font-size: .9rem; }
+    .final { border-color: #ff2fd6; box-shadow: 0 0 25px rgba(255,47,214,.4); }
+  </style>
+</head>
+<body>
+  <h1>NEÓN <span>FEST</span></h1>
+  <p class="sub">Proyecto web en 5 clases · 1.5 horas cada una · HTML, CSS y JavaScript</p>
+
+  <div class="grid">
+    <a class="clase" href="clase-1/index.html">
+      <span class="num">Clase 1</span>
+      <h2>Estructura HTML</h2>
+      <p>Cartel, horarios, boletos, galería y newsletter. Sin estilos todavía.</p>
+    </a>
+    <a class="clase" href="clase-2/index.html">
+      <span class="num">Clase 2</span>
+      <h2>CSS: estética neón</h2>
+      <p>Variables, brillo neón, título glitch, sol synthwave y piso en perspectiva.</p>
+    </a>
+    <a class="clase" href="clase-3/index.html">
+      <span class="num">Clase 3</span>
+      <h2>Flexbox, Grid y responsive</h2>
+      <p>Cinta infinita, tarjetas de artistas, boletos, galería mosaico y versión para celular.</p>
+    </a>
+    <a class="clase" href="clase-4/index.html">
+      <span class="num">Clase 4</span>
+      <h2>JavaScript I</h2>
+      <p>Menú móvil, cuenta regresiva en tiempo real y pestañas de horarios.</p>
+    </a>
+    <a class="clase final" href="clase-5/index.html">
+      <span class="num">Clase 5 · Final</span>
+      <h2>JavaScript II</h2>
+      <p>Carrito de boletos, confeti, lightbox, validación y luz que sigue al mouse.</p>
+    </a>
+  </div>
+</body>
+</html>
